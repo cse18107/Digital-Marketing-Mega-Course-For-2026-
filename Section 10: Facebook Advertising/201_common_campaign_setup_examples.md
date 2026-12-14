@@ -35,7 +35,8 @@ flowchart TD
 - Use multiple creatives to give Meta different advertising options.
 
 **Mermaid diagram:**
-```marmaid
+
+```mermaid
 flowchart TD
     A[Campaign] --> B[One Ad Set]
     B --> C[Broad Targeting]
@@ -66,7 +67,7 @@ flowchart TD
 
 **Mermaid diagram:**
 
-```marmaid
+```mermaid
 flowchart TD
     A[Ad Account - $100/day] --> B[Prospecting Campaign - $90]
     A --> C[Retargeting Campaign - $10]
@@ -95,7 +96,7 @@ flowchart TD
 
 **Mermaid diagram:**
 
-```marmaid
+```mermaid
 flowchart TD
     A[Campaign - $100/day CBO] --> B[Meta Controls Budget Allocation]
 
@@ -123,7 +124,7 @@ flowchart TD
 
 **Mermaid diagram:**
 
-```marmaid
+```mermaid
 flowchart TD
     A[Campaign - $100/day ABO] --> B[Advertiser Controls Each Ad Set Budget]
 
@@ -171,7 +172,7 @@ This structure separates scaling, retargeting and creative testing.
 
 **Mermaid diagram:**
 
-```marmaid
+```mermaid
 flowchart TD
     A[Ad Account] --> B[Scaling Campaign]
     A --> C[Retargeting Campaign]
