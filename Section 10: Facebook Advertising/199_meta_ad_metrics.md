@@ -1,105 +1,191 @@
-# **Meta Ads Auction System**
+# **Important Metrics in Meta Ads Manager**
 
-Meta uses an **ad auction system** to determine which advertisements are shown to users and in what order.
+Meta Ads Manager provides different metrics to measure clicks, reach, engagement, video performance, conversions and advertising costs.
 
-Whenever an advertising opportunity becomes available, eligible ads compete in an auction to reach that user.
+## **1. Click Metrics**
 
-**Important:** The advertiser with the highest bid does not automatically win. Meta considers three major factors.
+| Metric                 | Meaning                                                                                        |
+| ---------------------- | ---------------------------------------------------------------------------------------------- |
+| **Clicks (All)**       | All clicks on an ad, including clicks on the profile, image, comments and links.               |
+| **Link Clicks**        | Clicks on links that take users to a destination, such as a website or Meta destination.       |
+| **Unique Link Clicks** | Number of unique people who clicked a link. Repeat clicks by the same person are counted once. |
+| **Outbound Clicks**    | Clicks that take users outside Meta's platforms to an external destination.                    |
 
-## **1. Three factors that determine auction results**
+**Important:** Clicks (All) and Link Clicks are different. For website traffic campaigns, pay particular attention to Link Clicks and Outbound Clicks.
 
-Meta evaluates ads using three main factors:
+## **2. Cost and Click-Through Metrics**
 
-**A. Advertiser Bid**
+| Metric                      | Meaning                                               |
+| --------------------------- | ----------------------------------------------------- |
+| **CPC (All)**               | Average cost per click of any type.                   |
+| **Cost per Link Click**     | Average cost for each link click.                     |
+| **Cost per Outbound Click** | Average cost for each outbound click.                 |
+| **CTR (All)**               | Percentage of impressions that generated any click.   |
+| **Link CTR**                | Percentage of impressions that generated link clicks. |
 
-- The amount the advertiser is willing to pay for the desired result.
-- Meta's automated bidding can adjust bids according to the campaign budget and bidding strategy.
-- The highest bid does not automatically win.
+**Formulas:**
 
-**B. Estimated Action Rate**
+\\[ CTR = \frac{\text{Clicks}}{\text{Impressions}}\times100 \\]
 
-- Meta predicts how likely a particular person is to take the action you want.
-- The desired action depends on your campaign objective, such as a purchase, lead, click or video view.
-- Ads predicted to generate more desired actions have an advantage.
+\\[ Link\ CTR = \frac{\text{Link Clicks}}{\text{Impressions}}\times100 \\]
 
-**Example:**
+For website campaigns, Link CTR is generally more useful than CTR (All).
 
-- Advertiser A: 3 purchases per 100 clicks.
-- Advertiser B: 5 purchases per 100 clicks.
+## **3. Reach, Impressions and Frequency**
 
-Advertiser B has a higher observed conversion rate. This may help its estimated action rate, although Meta predicts results for each person and ad rather than simply using the advertiser's overall conversion rate.
+| Metric          | Meaning                                          |
+| --------------- | ------------------------------------------------ |
+| **Reach**       | Number of unique people who saw your ad.         |
+| **Impressions** | Total number of times your ad was displayed.     |
+| **Frequency**   | Average number of times each person saw your ad. |
 
-**C. Ad Quality**\
-Meta evaluates the quality and relevance of the advertising experience using signals such as:
+\\[ Frequency = \frac{\text{Impressions}}{\text{Reach}} \\]
 
-- Positive and negative feedback from users.
-- Whether people hide or report the ad.
-- Low-quality characteristics, such as clickbait, misleading claims and engagement bait.
-- The experience users receive after clicking the advertisement.
+**Example:** Your ad gets 10,000 impressions and reaches 2,000 people.
 
-[image](https://www.google.com/s2/favicons?domain=https://www.secure.facebook.com\&sz=32)
+Frequency = 5. Each person saw the ad 5 times on average.
 
-Meta for Business+1
-
-## **2. How does Meta determine the auction winner?**
-
-Meta evaluates the three factors together to determine an ad's **Total Value**.
-
-## **Meta Ad Auction**
-
-**Advertiser Bid**
-
-## **+**
-
-**Estimated Action Rate**
-
-## **+**
-
-**Ad Quality**
-
-**Total Value**
-
-Ad with the highest total value wins the auction.
-
-*Conceptual representation, not Meta's published mathematical formula or factor weights.*&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.secure.facebook.com\&sz=32)
-
-Meta for Business+1
-
-
-
-## **3. How to improve auction performance**
-
-- **Better creatives:** Create relevant, engaging advertisements.
-- **Correct objective:** Optimize for the actual business result you want.
-- **Relevant audience:** Reach people who are likely to be interested in your product.
-- **Avoid clickbait:** Set accurate expectations about the product.
-- **Good landing page experience:** Ensure the website delivers what the advertisement promises.
+Frequency helps identify whether your audience is repeatedly seeing the same ads. Monitor it alongside results and creative performance; there is no universal ideal frequency.
 
 ## **4. CPM – Cost Per 1,000 Impressions**
 
-CPM means the amount spent to generate 1,000 ad impressions.
+- CPM means Cost Per Mille (1,000 impressions).
+- It measures how much you pay to display your ad 1,000 times.
 
-\\[ CPM = \frac{\text{Advertising Spend}}{\text{Impressions}}\times 1000 \\]
+\\[ CPM = \frac{\text{Amount Spent}}{\text{Impressions}}\times1000 \\]
+
+Example: ₹1,000 spent for 20,000 impressions = **₹50 CPM**.
+
+CPM varies by audience, competition, campaign objective, season and other factors. A high CPM does not automatically mean your ad is poor.
+
+## **5. Results**
+
+**Results** shows the number of outcomes achieved based on your campaign's selected performance goal.
+
+Examples:
+
+- Awareness campaign → Reach, impressions or ad recall, depending on the performance goal.
+- Traffic campaign → Landing page views or link clicks, depending on optimization.
+- Sales campaign → Purchases.
+- Leads campaign → Leads.
+
+The Results metric is objective-dependent, so it may not always represent purchases.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://z-p4-lookaside.fbsbx.com\&sz=32)
+
+Meta Business Help Center+1
+
+
+
+## **6. Awareness Metrics**
+
+| Metric                                | Meaning                                                                       |
+| ------------------------------------- | ----------------------------------------------------------------------------- |
+| **Estimated Ad Recall Lift (People)** | Estimated number of people likely to remember seeing your ad within two days. |
+| **Cost per Estimated Ad Recall Lift** | Average advertising cost per estimated person who remembers the ad.           |
+
+These metrics are particularly relevant to campaigns focused on brand awareness. They are estimates, not a direct count of people surveyed.
+
+## **7. Video Metrics**
+
+| Metric                      | Meaning                                                                                                             |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| **3-Second Video Plays**    | Number of times a video played for at least 3 seconds, or nearly its full length if shorter than 3 seconds.         |
+| **Cost per 3-Second Play**  | Average cost for each 3-second video play.                                                                          |
+| **ThruPlays**               | Number of times a video was watched to completion if shorter than 15 seconds, or for at least 15 seconds if longer. |
+| **Cost per ThruPlay**       | Average cost for each ThruPlay.                                                                                     |
+| **Video Average Play Time** | Average time people spent watching the video, including replays.                                                    |
+
+**How to use these metrics:**
+
+- 3-second plays help evaluate whether your opening captures attention.
+- ThruPlays help evaluate whether people continue watching.
+- Average play time helps compare how long people watch different videos.
+
+Meta also supports a **2-second continuous video views** performance goal in eligible awareness campaigns.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://business.facebook.com\&sz=32)
+
+Meta for Business+1
+
+
+
+## **8. Website and Ecommerce Metrics**
+
+These metrics help track what people do after clicking your advertisements.
+
+| Metric                        | Meaning                                                                        |
+| ----------------------------- | ------------------------------------------------------------------------------ |
+| **Landing Page Views**        | Number of times people clicked an ad and successfully loaded its landing page. |
+| **View Content**              | Number of tracked views of a product or content page.                          |
+| **Add to Cart**               | Number of tracked times users added products to their carts.                   |
+| **Initiate Checkout**         | Number of times users started the checkout process.                            |
+| **Purchases**                 | Number of tracked purchases attributed to your ads.                            |
+| **Cost per Purchase**         | Advertising spend divided by attributed purchases.                             |
+| **Purchase Conversion Value** | Total purchase value attributed to your ads.                                   |
+
+**Important:** Website conversion tracking generally uses Meta Pixel and/or Conversions API. Both can help send website events to Meta.
+
+Typical ecommerce journey:
+
+**Ad Click**
+
+**Landing Page View**
+
+**View Content**
+
+**Add to Cart**
+
+**Initiate Checkout**
+
+Purchase
+
+There can be drop-offs between every stage. Comparing these metrics helps identify where potential customers are leaving.
+
+## **9. ROAS – Return on Ad Spend**
+
+ROAS measures the revenue attributed to advertising compared with the advertising spend.
+
+\\[ ROAS = \frac{\text{Attributed Revenue}}{\text{Ad Spend}} \\]
+
+**Example:**
+
+- Advertising spend = $200
+- Attributed revenue = $600
+- ROAS = 3x
+
+A 3x ROAS means you generated $3 in attributed revenue for every $1 spent on advertising.
+
+**Important:** ROAS is not profit. You must also consider product costs, shipping, payment fees, operating expenses and other costs to calculate actual profitability.
+
+## **10. Lead Metrics**
+
+| Metric                  | Meaning                                            |
+| ----------------------- | -------------------------------------------------- |
+| **Leads**               | Number of leads attributed to your advertisements. |
+| **Cost per Lead (CPL)** | Average advertising cost for generating one lead.  |
+
+\\[ CPL = \frac{\text{Advertising Spend}}{\text{Number of Leads}} \\]
 
 Example:
 
-- Advertising spend = ₹1,000
-- Impressions = 20,000
-- CPM = ₹50
+- Advertising spend = $150
+- Leads generated = 15
+- CPL = $10
 
-**Important:** CPM is an advertising performance metric, not one of the three auction factors. A lower CPM does not automatically mean better campaign performance.
+The goal is to acquire qualified leads at a cost that makes business sense.
 
-## **5. Key Takeaways**
+## **Quick Revision: Important Metrics**
 
-1. Every eligible advertising opportunity triggers an auction.
-2. Meta considers bid, estimated action rate and ad quality.
-3. The highest bidder does not automatically win.
-4. Negative feedback and poor user experiences can hurt ad quality.
-5. Comments and likes alone do not guarantee better auction performance.
-6. Focus on relevant creatives, genuine engagement and a good post-click experience.
+| Category          | Metrics to remember                                            |
+| ----------------- | -------------------------------------------------------------- |
+| Clicks            | Clicks (All), Link Clicks, Unique Link Clicks, Outbound Clicks |
+| Click performance | CPC, Cost per Link Click, CTR, Link CTR                        |
+| Delivery          | Reach, Impressions, Frequency, CPM                             |
+| Awareness         | Estimated Ad Recall Lift                                       |
+| Video             | 3-Second Plays, ThruPlays, Average Play Time                   |
+| Ecommerce         | Landing Page Views, Add to Cart, Initiate Checkout, Purchases  |
+| Revenue           | Cost per Purchase, Purchase Value, ROAS                        |
+| Lead generation   | Leads, Cost per Lead                                           |
 
-**Core principle:** Meta aims to match relevant advertisements with the people most likely to take the advertiser's desired action while maintaining a good user experience.
-
-*Reference: [Meta – The Ad Auction Explained](https://www.facebook.com/business/ads/ad-auction?utm_source=chatgpt.com).*
+**Note:** The instructor's suggested CTR benchmarks (1%, 2%, 3%), CPM ranges and frequency targets are not universal performance standards. They vary by campaign, industry, audience and objective.
