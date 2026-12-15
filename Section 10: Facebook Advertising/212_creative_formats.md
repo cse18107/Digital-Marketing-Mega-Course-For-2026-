@@ -80,7 +80,6 @@ Collection ads combine a primary visual (image or video) with a product selectio
 
 [Collection Ads: How They Work on Facebook & Instagram - Confect.io](https://images.openai.com/static-rsc-4/r9L11Y4-VXT4WQFdFiHLtvAKLv9bpjfiK6-rikAh7hg4V18Fw-WLc69lVAcrZpJRAOhcrV7LZbIzIHoDMRK0yQQFsbYJ5G1oYy2kcve9GUjHjZFzUomEEOPVTuoec9XKHp6uv6mZAH7TND_HkL-NCXxNZTEYn9DO6-dCcB4J5gw?purpose=inline)
 
-7
 
 **Advantages**
 
