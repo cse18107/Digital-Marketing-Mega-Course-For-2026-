@@ -150,10 +150,6 @@ For example:
 
 Meta supports standard events as well as custom events.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://eventsmanager.facebook.com\&sz=32)
-
-Meta for Business+1
-
 
 
 ### **Example workflow**
@@ -218,12 +214,6 @@ Suppose you create an audience with 14-day retention.
 
 Meta's website Custom Audience setup supports event and URL rules, retention windows and inclusion/exclusion conditions. Website audiences begin populating from the time they are created; they don't backfill historical visits from before creation.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://z-p4-lookaside.fbsbx.com\&sz=32)
-
-Meta Business Help Center
-
-
-
 ## **3.2 Product viewers**
 
 This is more specific than general website visitors.
@@ -254,13 +244,13 @@ Configure:
 
 ### **What advertisement should you show?**
 
-[Phoenix Oversized T-Shirt | "From the Ashes We Rise" Graphic Tee  – The Arc Lane](https://images.openai.com/static-rsc-4/qcumcerVV4ZTuctBlQ_AZwpkJvRivhwpNX2DxSurHZPfbycomYZqJJj3MMl2XFbhYJ11V3R9rKudfUx9CSVBnbO262tXabTdBT0JOjzdKnUSuBd20BTB6EK2BECxzS0pqKDqlOkQo0Xib2pxx3qQifH-KVtlP6daNChc4T2HHMc?purpose=inline)
+![Phoenix Oversized T-Shirt | "From the Ashes We Rise" Graphic Tee  – The Arc Lane](https://images.openai.com/static-rsc-4/qcumcerVV4ZTuctBlQ_AZwpkJvRivhwpNX2DxSurHZPfbycomYZqJJj3MMl2XFbhYJ11V3R9rKudfUx9CSVBnbO262tXabTdBT0JOjzdKnUSuBd20BTB6EK2BECxzS0pqKDqlOkQo0Xib2pxx3qQifH-KVtlP6daNChc4T2HHMc?purpose=inline)
 
 **Previously viewed product**
 
 Show the same T-shirt.
 
-[Are Washed & Tie-Dye T-Shirts Still in Style in 2026? | MARK FAST Men’](https://images.openai.com/static-rsc-4/tABI7T4bFsywzMJiR5juIgAnya4bkLxi_ZkitHv8L6hwkl3BGjqJSksC6P9SVEC4aDBe7yP2_ndMskLQ91lfBLi295CSC5_fDAzj97kZa4H4VGHz7WZCDVQ7tZPwjyK_RolPt_Hz4pCTz8AfR-P_tbuPoG8TLHIjW0v8guhKqdU?purpose=inline)
+![Are Washed & Tie-Dye T-Shirts Still in Style in 2026? | MARK FAST Men’](https://images.openai.com/static-rsc-4/tABI7T4bFsywzMJiR5juIgAnya4bkLxi_ZkitHv8L6hwkl3BGjqJSksC6P9SVEC4aDBe7yP2_ndMskLQ91lfBLi295CSC5_fDAzj97kZa4H4VGHz7WZCDVQ7tZPwjyK_RolPt_Hz4pCTz8AfR-P_tbuPoG8TLHIjW0v8guhKqdU?purpose=inline)
 
 **Product in real life**
 
@@ -485,11 +475,6 @@ You can still build an audience based on their eligible video engagement.
 Meta's video engagement audience options changed in October 2026.
 
 The current options described in Meta's Help Center are:&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://z-p4-lookaside.fbsbx.com\&sz=32)
-
-Meta Business Help Center
-
 
 
 | Audience                     | Video engagement requirement                                                                |
