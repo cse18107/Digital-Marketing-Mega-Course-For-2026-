@@ -554,12 +554,6 @@ Select:
 
 Meta also provides lead form engagement audiences for other form interactions, including people who opened and submitted forms.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://z-p4-lookaside.fbsbx.com\&sz=32)
-
-Meta Business Help Center
-
-
-
 ### **Advertisement strategy**
 
 Show:
@@ -599,11 +593,6 @@ You can use eligible customer information to create a Customer List Custom Audie
 5. Eligible matches can be added to the audience.
 
 Meta's customer-list documentation describes matching identifiers such as email addresses, phone numbers and other supported fields. Advertisers are responsible for having the necessary rights and permissions to use the data.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://developers.facebook.com\&sz=32)
-
-developers.facebook.com+1
-
 
 
 ### **Customer-list audience examples**
@@ -666,11 +655,6 @@ This is particularly valuable for businesses where most purchases happen inside 
 
 Meta describes app SDK-based retargeting for actions such as adding items to a basket without completing a purchase.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://business-auth.facebook.com\&sz=32)
-
-Meta for Business+1
-
-
 
 ## **3.11 Additional audience sources**
 
@@ -686,11 +670,6 @@ There are several other useful sources worth knowing.
 | CRM integrations            | Qualified leads and customer segments                        | Sales follow-up          |
 
 Meta's shopping Custom Audiences include eligible commerce interactions, and its retargeting tools can use catalogue-based activity to show relevant products.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://en-gb.facebook.com\&sz=32)
-
-Meta for Business+1
-
 
 
 # **4. Complete audience source reference**
@@ -759,25 +738,25 @@ Some visitors won't be matched because of browser restrictions, consent choices,
 
 **Rahul's journey**
 
-[Instagram Search & Explore: How Do I Search on Instagram?](https://images.openai.com/static-rsc-4/Vj8xvtvj-Mg8ozEfs3e5z9004LRNWmAmYcdGe-D6KedonVwbyyyfyVmknkua1vlvo9F8HNqKX1dxexyJdXjeYjtDFa0q-2S-Dqp1HkiKSAcCZuSp5qm0QYntxGYUaHeutDkiVHPFHNiuOpLroRFK4f5Q5sWZ7HAecdtdQXJEtJs?purpose=inline)
+![Instagram Search & Explore: How Do I Search on Instagram?](https://images.openai.com/static-rsc-4/Vj8xvtvj-Mg8ozEfs3e5z9004LRNWmAmYcdGe-D6KedonVwbyyyfyVmknkua1vlvo9F8HNqKX1dxexyJdXjeYjtDFa0q-2S-Dqp1HkiKSAcCZuSp5qm0QYntxGYUaHeutDkiVHPFHNiuOpLroRFK4f5Q5sWZ7HAecdtdQXJEtJs?purpose=inline)
 
 **Step 1. Instagram**
 
 Rahul sees your Lane&Life advertisement.
 
-[Rise of AI shopping ‘agents’ set to transform online shopping – The Irish Times](https://images.openai.com/static-rsc-4/5hOcsumCqRnEFLzj0RJb9m_1EETA8EVJcIq1UYSCziIGqkO59iaLeiHQbTEUFjp1h-zrB9Tpf_ZcT7K1nY51U5a4q5m9YGFnCBhP-DBpF_tPCipWSTjjaEkjgy7eGb_py_X-r8oTKi1nFDhAWqswfo4xzeCYCR9oS0K2TBVHHdI?purpose=inline)
+![Rise of AI shopping ‘agents’ set to transform online shopping – The Irish Times](https://images.openai.com/static-rsc-4/5hOcsumCqRnEFLzj0RJb9m_1EETA8EVJcIq1UYSCziIGqkO59iaLeiHQbTEUFjp1h-zrB9Tpf_ZcT7K1nY51U5a4q5m9YGFnCBhP-DBpF_tPCipWSTjjaEkjgy7eGb_py_X-r8oTKi1nFDhAWqswfo4xzeCYCR9oS0K2TBVHHdI?purpose=inline)
 
 **Step 2. Website**
 
 Rahul visits the product page. Pixel sends a ViewContent event.
 
-[What’s new at Supermetrics in February 2024](https://images.openai.com/static-rsc-4/xyMLJxC9CHAuSTkBGR93WFcrYJZAmr2nPwdbe7b9jqdh9WZEFxBAzRzlzeaVwIGhh2cttQNRg6AdFQ9uVTLm1EH4QFATpthjs4AUlisKHsOPtVB5yqoeNdWMdTwkJYszs49B2_iFCUeCNsMcXM6OfTODanuDk9DvtKcCC05mmII?purpose=inline)
+![What’s new at Supermetrics in February 2024](https://images.openai.com/static-rsc-4/xyMLJxC9CHAuSTkBGR93WFcrYJZAmr2nPwdbe7b9jqdh9WZEFxBAzRzlzeaVwIGhh2cttQNRg6AdFQ9uVTLm1EH4QFATpthjs4AUlisKHsOPtVB5yqoeNdWMdTwkJYszs49B2_iFCUeCNsMcXM6OfTODanuDk9DvtKcCC05mmII?purpose=inline)
 
 **Step 3. Matching**
 
 Meta processes available matching information and may associate the event with Rahul's eligible Meta account.
 
-[SNS動画広告のメリットと事例10選！成功のポイントも紹介 | 動画幹事](https://images.openai.com/static-rsc-4/MuszcGyU5RgwkXVutSmcx62EZ1UYGPK-JZnw1Xs0RBm_ArXY7gLVgjPi70HupNXuv73RM-mrqcavJG-WqLXv1IbKNF7j7gsA2uahHSvbvUMO4qr3pIwo5x7RsEvdYVY-r72xVmjPgs_1dTBE_qqOy8wMLejrvgvkmAgX8hlgz5o?purpose=inline)
+![SNS動画広告のメリットと事例10選！成功のポイントも紹介 | 動画幹事](https://images.openai.com/static-rsc-4/MuszcGyU5RgwkXVutSmcx62EZ1UYGPK-JZnw1Xs0RBm_ArXY7gLVgjPi70HupNXuv73RM-mrqcavJG-WqLXv1IbKNF7j7gsA2uahHSvbvUMO4qr3pIwo5x7RsEvdYVY-r72xVmjPgs_1dTBE_qqOy8wMLejrvgvkmAgX8hlgz5o?purpose=inline)
 
 **Step 4. Retargeting**
 
@@ -823,11 +802,6 @@ Conversions API can improve event coverage and matching, but it does not guarant
 
 Meta recommends using Pixel and Conversions API together where appropriate.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://eventsmanager.facebook.com\&sz=32)
-
-Meta for Business+1
-
-
 
 **Privacy note:** Configure consent, data handling and customer-list usage in accordance with applicable privacy requirements. Hashing identifiers is a security measure, not a substitute for permission or a lawful basis to use the data.
 
@@ -837,9 +811,9 @@ Let's make the process practical.
 
 You will use the Audiences section in Meta Ads Manager.
 
-[Facebook Audience Overlap Explained + Ways to Avoid It](https://images.openai.com/static-rsc-4/Hi8JkQknYVFgOWUe0U2mEYTpe605cm2mhH1FLA6hAl7t1BKpBWzv8p_tdlfZjnzdHPWZPFsB4sMt3_WZLVNhXiKEHhc6_Sqn_Dx052qAMGu4OGK2VYbDO6S_srOxkUe8dEgj8AU_PKxDVADNM5vzJo9rPE4ZItpMj9AxU1PuTIk?purpose=inline)
+![Facebook Audience Overlap Explained + Ways to Avoid It](https://images.openai.com/static-rsc-4/Hi8JkQknYVFgOWUe0U2mEYTpe605cm2mhH1FLA6hAl7t1BKpBWzv8p_tdlfZjnzdHPWZPFsB4sMt3_WZLVNhXiKEHhc6_Sqn_Dx052qAMGu4OGK2VYbDO6S_srOxkUe8dEgj8AU_PKxDVADNM5vzJo9rPE4ZItpMj9AxU1PuTIk?purpose=inline)
 
-[semrush.com](https://www.semrush.com/blog/facebook-audience-overlap/?utm_source=chatgpt.com)
+![semrush.com](https://www.semrush.com/blog/facebook-audience-overlap/?utm_source=chatgpt.com)
 
 ### **Step 1: Open Audiences**
 
@@ -992,9 +966,9 @@ Exclude:
 
 Use a product discovery creative.
 
-[Tee-Verse | Premium Oversized Graphic T-Shirts & Streetwear India](https://images.openai.com/static-rsc-4/OVbg1cIKYU8bsRYuvjOzgXIecyLxLe6qKfEQyNK1mvtu__hYLfNJkwYIQPWc8vvuA5_w2z8A5LBMVPGFSNVvrlszk3YKRJgVnfhFP0S4qIg5Wa_rs7hrOmY20h80TohcC4znzCPWAN1KOQXXcQO3OF9Zr3Ib9Qol-wchCxM7AzM?purpose=inline)
+![Tee-Verse | Premium Oversized Graphic T-Shirts & Streetwear India](https://images.openai.com/static-rsc-4/OVbg1cIKYU8bsRYuvjOzgXIecyLxLe6qKfEQyNK1mvtu__hYLfNJkwYIQPWc8vvuA5_w2z8A5LBMVPGFSNVvrlszk3YKRJgVnfhFP0S4qIg5Wa_rs7hrOmY20h80TohcC4znzCPWAN1KOQXXcQO3OF9Zr3Ib9Qol-wchCxM7AzM?purpose=inline)
 
-[tee-verse.com](https://www.tee-verse.com/?utm_source=chatgpt.com)
+![tee-verse.com](https://www.tee-verse.com/?utm_source=chatgpt.com)
 
 | Setting      | Configuration                                                        |
 | ------------ | -------------------------------------------------------------------- |
@@ -1074,9 +1048,9 @@ Use:
 - Customer reviews.
 - Product specifications.
 
-[FIRE ELEMENT COLLECTION – Omnithreads.life](https://images.openai.com/static-rsc-4/9Y4AKnazrmM4pajn3PcpH1M0CRlN-VRbaFH1Dyo7KDhI1jrIZQHRWvu-2WzcGHhYeFHFyZNqFbkk4fiXt0fKA9fGrOf8zaD8d4RawjtQik6Xz779-zq0jPjcXkU_UcURRm0dYlbO9q2XGFabyGgWIVYCOu8akhAl41AboV146Ug?purpose=inline)
+![FIRE ELEMENT COLLECTION – Omnithreads.life](https://images.openai.com/static-rsc-4/9Y4AKnazrmM4pajn3PcpH1M0CRlN-VRbaFH1Dyo7KDhI1jrIZQHRWvu-2WzcGHhYeFHFyZNqFbkk4fiXt0fKA9fGrOf8zaD8d4RawjtQik6Xz779-zq0jPjcXkU_UcURRm0dYlbO9q2XGFabyGgWIVYCOu8akhAl41AboV146Ug?purpose=inline)
 
-[omnithreads.life](https://www.omnithreads.life/collections/fire?utm_source=chatgpt.com)
+![omnithreads.life](https://www.omnithreads.life/collections/fire?utm_source=chatgpt.com)
 
 Example copy:
 
@@ -1143,9 +1117,9 @@ These segments can receive different messages.
 
 ### **Ad configuration**
 
-[Streetwear Digital Designs for Clothing Brands | Nuance Design Lab  – NuanceDesignLab](https://images.openai.com/static-rsc-4/H6eqktTJQsdnQ1AAz2pZQaWqo--K51SapNMOjToXwa8r9tYCe4mC2ZuAOk5IwzGomLaFFAOqwniHdSH8otVy9gdACiBtI4TJcgxDADMIRdak3ZcXlHczJeXwBW3mAOyv2A5HSaOJJEknHOLKw3KaCkt5uNNfwa5XI9uTHDvnqGc?purpose=inline)
+![Streetwear Digital Designs for Clothing Brands | Nuance Design Lab  – NuanceDesignLab](https://images.openai.com/static-rsc-4/H6eqktTJQsdnQ1AAz2pZQaWqo--K51SapNMOjToXwa8r9tYCe4mC2ZuAOk5IwzGomLaFFAOqwniHdSH8otVy9gdACiBtI4TJcgxDADMIRdak3ZcXlHczJeXwBW3mAOyv2A5HSaOJJEknHOLKw3KaCkt5uNNfwa5XI9uTHDvnqGc?purpose=inline)
 
-[nuancedesignlab.com](https://nuancedesignlab.com/?utm_source=chatgpt.com)
+![nuancedesignlab.com](https://nuancedesignlab.com/?utm_source=chatgpt.com)
 
 Example:
 
@@ -1326,9 +1300,9 @@ You can further segment:
 
 ### **Ad configuration**
 
-[Clothing Photography - CIMED X OVERCOME COLLAB :: Behance](https://images.openai.com/static-rsc-4/MQuHfLjvLnKupph2kADjpsNyip1acG52o-b5w7I8OMVx5hGmQ7hzAH3XdNo2xSFn-UXowGcqOhpsoRwPBK4l16_o2xRFDuedJcrtkIN5ehWVNYPzkOlheePIRxQ_abeKGVB0zkHrBK5RPiOub4wM4Ojpac88FqmG8o9X2Ibiu1I?purpose=inline)
+![Clothing Photography - CIMED X OVERCOME COLLAB :: Behance](https://images.openai.com/static-rsc-4/MQuHfLjvLnKupph2kADjpsNyip1acG52o-b5w7I8OMVx5hGmQ7hzAH3XdNo2xSFn-UXowGcqOhpsoRwPBK4l16_o2xRFDuedJcrtkIN5ehWVNYPzkOlheePIRxQ_abeKGVB0zkHrBK5RPiOub4wM4Ojpac88FqmG8o9X2Ibiu1I?purpose=inline)
 
-[behance.net](https://www.behance.net/gallery/123322087/Clothing-Photography-CIMED-X-OVERCOME-COLLAB?utm_source=chatgpt.com)
+![behance.net](https://www.behance.net/gallery/123322087/Clothing-Photography-CIMED-X-OVERCOME-COLLAB?utm_source=chatgpt.com)
 
 Show:
 
@@ -1801,13 +1775,13 @@ Pixel/CAPI events send product IDs and customer actions.
 
 Meta uses eligible product and audience information.
 
-[Pheonix  – Luka Originals](https://images.openai.com/static-rsc-4/2PdNSQstC5kSk07a3vTazHJUofzEa_Pa_YXsVz9Va2Je7KktQ4yzHq37fkBoYvHcGQcr_GYr_Ozi6_zNDJNeO3eWbZV94py9QQCSdkYqm4_F8qVqGHj9-xCFsO11IbtARe3JWnoi_TWIFj5o9O1484QvVejWPkzsYluQGiRQ03M?purpose=inline)
+![Pheonix  – Luka Originals](https://images.openai.com/static-rsc-4/2PdNSQstC5kSk07a3vTazHJUofzEa_Pa_YXsVz9Va2Je7KktQ4yzHq37fkBoYvHcGQcr_GYr_Ozi6_zNDJNeO3eWbZV94py9QQCSdkYqm4_F8qVqGHj9-xCFsO11IbtARe3JWnoi_TWIFj5o9O1484QvVejWPkzsYluQGiRQ03M?purpose=inline)
 
 Rahul's product
 
 Amit's product
 
-[Rise - White          – DeathByZero](https://images.openai.com/static-rsc-4/adsJ1IEzdO99vR7pidjn_mVgcqc9wYhd_moVzxi5DKtOwz3V5gicm2Cvc6Z3XyDLax6LI578ekdcMwjNxEGQwYrAMnIpRguhBix0bm2fMcy78l1GAOUrWwT4uwZ2gm5FoKa4xse5QJ8GAdTS88jSdN_qTUZK44cCKfAOgcqX9iA?purpose=inline)
+![Rise - White          – DeathByZero](https://images.openai.com/static-rsc-4/adsJ1IEzdO99vR7pidjn_mVgcqc9wYhd_moVzxi5DKtOwz3V5gicm2Cvc6Z3XyDLax6LI578ekdcMwjNxEGQwYrAMnIpRguhBix0bm2fMcy78l1GAOUrWwT4uwZ2gm5FoKa4xse5QJ8GAdTS88jSdN_qTUZK44cCKfAOgcqX9iA?purpose=inline)
 
 Priya's product
 
@@ -1816,11 +1790,6 @@ Priya's product
 Each person may receive an ad featuring relevant catalogue items.
 
 Meta's catalogue retargeting supports showing relevant products based on previous product interactions, including products left in a basket.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://business.facebook.com\&sz=32)
-
-Meta for Business+1
-
 
 
 ## **11.2 What do you need?**
@@ -1889,10 +1858,6 @@ A Lookalike Audience is not itself a retargeting audience. It is an audience-exp
 
 Meta distinguishes Custom Audiences from Lookalike Audiences in its audience tools.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://business-auth.facebook.com\&sz=32)
-
-Facebook Business Auth+1
-
 
 
 # **13. Important mistakes to avoid in retargeting**
@@ -1933,11 +1898,6 @@ For strict retargeting:
 5. Verify the resulting audience settings before publishing.
 
 Meta documents that Advantage+ audience can expand beyond selected audience suggestions, while certain controls and exclusions remain available.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://en-gb.facebook.com\&sz=32)
-
-Meta for Business+1
-
 
 
 This is particularly important when you are trying to run separate campaigns for product viewers, cart abandoners and checkout abandoners.
